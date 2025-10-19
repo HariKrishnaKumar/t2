@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .profile i {
+            font-size: 60px;
+            color: #0072ff;
+        }
+        .profile-details h2 {
+            margin: 0;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+        }
+        .stat-box {
+            background: #f2f2f2;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            flex: 1;
+            margin: 0 10px;
+        }
+        .stat-box h3 {
+            margin: 0 0 10px;
+        }
+        .menu {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .menu-card {
+            background: #1a1a2e;
+            color: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            margin: 10px;
+            text-align: center;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: 0.3s;
+        }
+        .menu-card:hover {
+            background: #00f5c3;
+            color: black;
+        }
+        .menu-card i {
+            font-size: 24px;
+            margin-bottom: 8px;
+            display: block;
+        }
+        .logout-btn {
+            margin-top: 30px;
+            background-color: #e74c3c;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            float: right;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="profile">
+        <i class="fas fa-user-circle"></i>
+        <div class="profile-details">
+            <h2>{{ student.Name }}</h2>
+            <p><strong>ID:</strong> {{ student.ID }}</p>
+            <p><strong>Branch:</strong> {{ student.Branch }}</p>
+            <p><strong>Year:</strong> {{ student.Year }}</p>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-box">
+            <h3>Present</h3>
+            <p style="color: green; font-weight: bold; font-size: 20px;">{{ stats.present }}</p>
+        </div>
+        <div class="stat-box">
+            <h3>Absent</h3>
+            <p style="color: red; font-weight: bold; font-size: 20px;">{{ stats.absent }}</p>
+        </div>
+        <div class="stat-box">
+            <h3>Percentage</h3>
+            <p style="color: #0072ff; font-weight: bold; font-size: 20px;">{{ stats.percentage }}%</p>
+        </div>
+    </div>
+
+    <div class="menu">
+        <a href="{{ url_for('student_attendance') }}" class="menu-card">
+            <i class="fas fa-calendar-check"></i>
+            View Attendance
+        </a>
+        <a href="{{ url_for('student_chart') }}" class="menu-card">
+    <i class="fas fa-chart-bar"></i>
+    View Chart
+</a>
+
+        <a href="{{ url_for('student_download') }}" class="menu-card">
+            <i class="fas fa-file-download"></i>
+            Download Report
+        </a>
+
+        <a href="{{ url_for('submit_justification') }}" class="menu-card">
+  <i class="fas fa-file-alt"></i>
+  Submit Justification
+</a>
+
+        <a href="{{ url_for('view_justifications') }}" class="menu-card">
+    <i class="fas fa-clipboard-list"></i>
+    View Justifications
+</a>
+    </div>
+
+    <form action="/logout" method="post">
+        <button type="submit" class="logout-btn">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+    </form>
+</div>
+</body>
+</html>

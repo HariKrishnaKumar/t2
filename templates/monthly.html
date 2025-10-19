@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>📊 Monthly Attendance</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #2c3e50, #3498db);
+      color: white;
+      padding: 20px;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+      color: black;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 30px;
+      color: #2c3e50;
+    }
+
+    form {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    label {
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    select, button {
+      padding: 10px 15px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: #16a085;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #138d75;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+
+    th {
+      background-color: #16a085;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 24px;
+      background-color: #6c757d;
+      color: white;
+      font-size: 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: #5a6268;
+    }
+
+    .btn-container {
+      text-align: center;
+    }
+
+    .no-data {
+      text-align: center;
+      font-size: 18px;
+      color: #555;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>📊 Monthly Attendance</h2>
+
+    <form method="POST">
+      <label for="month">Select Month:</label>
+      <select name="month" id="month">
+        {% for month in months %}
+        <option value="{{ month }}" {% if month == selected_month %}selected{% endif %}>{{ month }}</option>
+        {% endfor %}
+      </select>
+
+      <label for="subject">Select Subject:</label>
+      <select name="subject" id="subject">
+        {% for subject in subjects %}
+        <option value="{{ subject }}" {% if subject == selected_subject %}selected{% endif %}>{{ subject }}</option>
+        {% endfor %}
+      </select>
+
+      <button type="submit">Filter</button>
+    </form>
+
+    {% if data %}
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Month</th>
+          <th>Days Present</th>
+          <th>Subject</th>
+          <th>Branch</th>
+          <th>Year</th>
+          <th>Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in data %}
+        <tr>
+          <td>{{ row['Name'] }}</td>
+          <td>{{ row['Month'] }}</td>
+          <td>{{ row['DaysPresent'] }}</td>
+          <td>{{ row['Subject'] }}</td>
+          <td>{{ row['Branch'] }}</td>
+          <td>{{ row['Year'] }}</td>
+          <td>{{ row['Date'] }}</td>
+          <td>{{ row['Status'] }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% else %}
+    <p class="no-data">No data available for selected month and subject.</p>
+    {% endif %}
+
+    <div class="btn-container">
+      <a href="{{ url_for('admin_dashboard') }}" class="back-btn">🔙 Back to Dashboard</a>
+    </div>
+  </div>
+</body>
+</html>

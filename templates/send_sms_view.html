@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Absentees & SMS Panel</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      padding: 40px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+    th {
+      background-color: #333;
+      color: white;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      font-size: 16px;
+      margin: 15px 10px 0;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+    }
+    .send-btn { background-color: #28a745; }
+    .send-btn:hover { background-color: #218838; }
+    .download-btn { background-color: #007bff; }
+    .download-btn:hover { background-color: #0056b3; }
+    .back-btn { background-color: #6c757d; }
+    .back-btn:hover { background-color: #5a6268; }
+    .filter-section {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+  .back-btn {
+  background-color: #6c757d;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  display: inline-block;
+}
+.back-btn:hover {
+  background-color: #5a6268;
+}
+
+    .filter-section input {
+      padding: 8px;
+      font-size: 16px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h2>📅 Absentees on {{ selected_date }}</h2>
+
+  <div class="filter-section">
+    <form method="POST" action="/show_absentees">
+      <label for="date">Select Date:</label>
+      <input type="date" id="date" name="date" value="{{ selected_date }}">
+      <button type="submit" class="btn download-btn">🔍 Filter</button>
+    </form>
+  </div>
+
+  {% if absentees %}
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>Branch</th>
+        <th>Year</th>
+        <th>Phone</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for student in absentees %}
+      <tr>
+        <td>{{ student['ID'] }}</td>
+        <td>{{ student['Name'] }}</td>
+        <td>{{ student['Subject'] }}</td>
+        <td>{{ student['Branch'] }}</td>
+        <td>{{ student['Year'] }}</td>
+        <td>{{ student['Phone'] }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <form method="POST" action="/confirm_send_sms">
+    <input type="hidden" name="date" value="{{ selected_date }}">
+    <button type="submit" class="btn send-btn">📤 Send SMS to All Absentees</button>
+  </form>
+
+  <form method="POST" action="/download_absentees">
+    <input type="hidden" name="date" value="{{ selected_date }}">
+    <button type="submit" class="btn download-btn">📥 Download as Excel</button>
+  </form>
+
+  {% else %}
+  <p style="text-align:center; font-size:18px;">🎉 All students are present on {{ selected_date }}.</p>
+  {% endif %}
+
+<div style="display: flex; justify-content: center; margin-top: 30px;">
+  <a href="/admin" class="btn back-btn">🔙 Back to Dashboard</a>
+</div>
+
+</div>
+
+</div>
+</body>
+</html>

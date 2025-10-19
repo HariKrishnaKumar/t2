@@ -1,0 +1,11 @@
+ID,Name,Date,Subject,Reason,Status
+101,Sahana B K,2025-05-20,DBMS,fever,Approved
+101,Sahana B K,2025-05-20,AI & ML,wedding,Rejected
+101,Sahana B K,2025-05-20,AI & ML,fever,Approved
+
+130,Chethan V,2025-06-15,Cloud Computing,fever,Approved
+131,Priya,2025-06-15,Cloud Computing,fever,Approved
+128,Spoorthi S,2025-06-15,Cloud Computing,wedding,Rejected
+130,Chethan V,2025-06-16,Cloud Computing,Trip,Approved
+128,Spoorthi S,2025-06-16,DBMS,fever,Approved
+128,Spoorthi S,2025-08-12,DBMS,fever,Approved

@@ -1,0 +1,314 @@
+[ABSENT] 202 - Arjun R at 12:48:03
+[ABSENT] 130 - sahana B k at 12:48:03
+[ABSENT] 220 - sahana B K at 12:48:03
+[ABSENT] 201 - sahana B K at 12:48:03
+[ABSENT] 206 - sahana B K at 12:48:03
+[ABSENT] 123 - sahana B K at 12:48:03
+[ABSENT] 101 - sahana B K at 12:48:03
+[PRESENT] 101 - sahana B K at 12:48:16
+[ABSENT] 102 - sahana B K at 14:41:35
+[ABSENT] 200 - sana at 14:41:35
+[PRESENT] 200 - sana at 14:41:48
+[ABSENT] 200 - sana at 14:47:32
+[ABSENT] 102 - sahana B K at 14:47:32
+[PRESENT] 200 - sana at 14:47:40
+[ABSENT] 102 - sahana B K at 14:53:09
+[ABSENT] 200 - sana at 14:53:09
+[PRESENT] 200 - sana at 14:53:15
+[ABSENT] 300 - spoorthi at 14:57:20
+[ABSENT] 102 - sahana B K at 14:57:20
+[ABSENT] 200 - sana at 14:57:20
+[PRESENT] 200 - sana at 14:57:31
+[PRESENT] 300 - spoorthi at 14:57:42
+[ABSENT] 102 - sahana B K at 14:59:01
+[ABSENT] 102 - sahana B K at 14:59:54
+[ABSENT] 200 - sana at 15:01:05
+[ABSENT] 102 - sahana B K at 15:01:05
+[ABSENT] 300 - spoorthi at 15:01:05
+[PRESENT] 200 - sana at 15:01:18
+[ABSENT] 300 - spoorthi at 15:59:32
+[ABSENT] 102 - sahana B K at 15:59:32
+[ABSENT] 200 - sana at 15:59:32
+[PRESENT] 200 - sana at 15:59:51
+[ABSENT] 102 - sahana B K at 16:14:40
+[ABSENT] 300 - spoorthi at 16:14:40
+[ABSENT] 200 - sana at 16:14:40
+[PRESENT] 200 - sana at 16:14:47
+[ABSENT] 300 - spoorthi at 08:17:52
+[ABSENT] 200 - sana at 08:17:52
+[ABSENT] 102 - sahana B K at 08:17:52
+[ABSENT] 200 - sana at 08:19:56
+[ABSENT] 300 - spoorthi at 08:19:56
+[ABSENT] 102 - sahana B K at 08:19:56
+[ABSENT] 202 - Reshma at 08:25:06
+[PRESENT] 202 - Reshma at 08:25:10
+[ABSENT] 202 - Reshma at 08:27:09
+[ABSENT] 205 - sahana B K at 08:27:09
+[PRESENT] 205 - sahana B K at 08:27:16
+[ABSENT] 205 - sahana B K at 11:17:18
+[ABSENT] 202 - Reshma at 11:17:18
+[PRESENT] 205 - sahana B K at 11:17:26
+[ABSENT] 202 - Reshma at 11:20:54
+[ABSENT] 205 - sahana B K at 11:20:54
+[PRESENT] 205 - sahana B K at 11:21:01
+[ABSENT] 205 - sahana B K at 12:37:56
+[ABSENT] 202 - Reshma at 12:37:56
+[ABSENT] 250 - sarvesh at 12:37:56
+[ABSENT] 207 - spoorhi S at 12:37:56
+[PRESENT] 205 - sahana B K at 12:38:04
+[PRESENT] 250 - sarvesh at 12:38:14
+[ABSENT] 101 - Sahana B K at 17:07:21
+[PRESENT] 101 - Sahana B K at 17:07:39
+[PRESENT] 101 - Sahana B K at 17:22:14
+[PRESENT] 101 - Sahana B K at 17:26:05
+[PRESENT] 101 - Sahana B K at 17:31:40
+[PRESENT] 101 - Sahana B K at 17:46:21
+[PRESENT] 101 - Sahana B K at 17:48:09
+[PRESENT] 101 - Sahana B K at 17:54:56
+[PRESENT] 101 - Sahana B K at 18:01:19
+[PRESENT] 101 - Sahana B K at 18:03:41
+[PRESENT] 101 - Sahana B K at 19:47:05
+[PRESENT] 101 - Sahana B K at 20:06:12
+[PRESENT] 101 - Sahana B K at 20:08:12
+[PRESENT] 101 - Sahana B K at 20:36:02
+[ABSENT] 101 - Sahana B K at 21:32:59
+[ABSENT] 101 - Sahana B K at 17:24:16
+[ABSENT] 101 - Sahana B K at 17:29:54
+[PRESENT] 101 - Sahana B K at 17:06:07
+[ABSENT] 102 - Spoorthi S at 17:06:12
+[PRESENT] 105 - bharathi at 12:09:18
+[ABSENT] 101 - Sahana B K at 12:09:25
+[ABSENT] 102 - Spoorthi S at 12:09:25
+[PRESENT] 101 - Sahana B K at 16:44:14
+[PRESENT] 101 - Sahana B K at 16:46:29
+[ABSENT] 105 - bharathi at 16:46:42
+[ABSENT] 102 - Spoorthi S at 16:46:42
+[PRESENT] 101 - Sahana B K at 16:53:50
+[ABSENT] 102 - Spoorthi S at 16:54:23
+[ABSENT] 105 - bharathi at 16:54:23
+[PRESENT] 108 - Sushmitha U at 14:29:35
+[PRESENT] 101 - Sahana B K at 14:29:51
+[ABSENT] 102 - Spoorthi S at 14:30:05
+[ABSENT] 105 - bharathi at 14:30:05
+[PRESENT] 107 - Sushmitha u at 14:31:34
+[PRESENT] 101 - Sahana B K at 14:31:53
+[PRESENT] 101 - Sahana B K at 14:33:11
+[PRESENT] 107 - Sushmitha u at 14:33:26
+[ABSENT] 105 - bharathi at 14:33:36
+[ABSENT] 108 - Sushmitha U at 14:33:36
+[ABSENT] 102 - Spoorthi S at 14:33:36
+[ABSENT] 102 - Spoorthi S at 10:35:18
+[ABSENT] 107 - Sushmitha u at 10:35:18
+[ABSENT] 108 - Sushmitha U at 10:35:18
+[ABSENT] 105 - bharathi at 10:35:18
+[PRESENT] 101 - Sahana B K at 10:36:38
+[PRESENT] 101 - Sahana B K at 11:05:08
+[PRESENT] 111 - leha KC at 11:05:50
+[PRESENT] 110 - Shubha at 11:06:05
+[PRESENT] 105 - bharathi at 11:06:28
+[PRESENT] 116 - Venkatesh Y J at 12:57:53
+[PRESENT] 101 - Sahana B K at 12:58:08
+[ABSENT] 112 - Shiva N at 12:58:37
+[ABSENT] 110 - Shubha at 12:58:37
+[ABSENT] 108 - Sushmitha U at 12:58:37
+[ABSENT] 107 - Sushmitha u at 12:58:37
+[ABSENT] 105 - bharathi at 12:58:37
+[ABSENT] 111 - leha KC at 12:58:37
+[ABSENT] 102 - Spoorthi S at 12:58:37
+[ABSENT] 114 - Pooja N at 12:58:37
+[ABSENT] 115 - Vani V at 12:58:37
+[PRESENT] 101 - Sahana B K at 13:00:01
+[PRESENT] 116 - Venkatesh Y J at 13:00:16
+[ABSENT] 108 - Sushmitha U at 13:00:52
+[ABSENT] 114 - Pooja N at 13:00:52
+[ABSENT] 115 - Vani V at 13:00:52
+[ABSENT] 102 - Spoorthi S at 13:00:52
+[ABSENT] 107 - Sushmitha u at 13:00:52
+[ABSENT] 111 - leha KC at 13:00:52
+[ABSENT] 112 - Shiva N at 13:00:52
+[ABSENT] 110 - Shubha at 13:00:52
+[PRESENT] 118 - Sudeep S at 13:16:19
+[PRESENT] 101 - Sahana B K at 13:16:45
+[ABSENT] 102 - Spoorthi S at 13:18:33
+[ABSENT] 115 - Vani V at 13:18:33
+[ABSENT] 114 - Pooja N at 13:18:33
+[ABSENT] 111 - leha KC at 13:18:33
+[ABSENT] 108 - Sushmitha U at 13:18:33
+[ABSENT] 112 - Shiva N at 13:18:33
+[ABSENT] 116 - Venkatesh Y J at 13:18:33
+[ABSENT] 110 - Shubha at 13:18:33
+[ABSENT] 107 - Sushmitha u at 13:18:33
+[PRESENT] 117 - Shruthi K G at 13:19:59
+[PRESENT] 115 - Vani V at 13:20:18
+[ABSENT] 107 - Sushmitha u at 13:23:12
+[ABSENT] 108 - Sushmitha U at 13:23:12
+[ABSENT] 118 - Sudeep S at 13:23:12
+[ABSENT] 116 - Venkatesh Y J at 13:23:12
+[ABSENT] 110 - Shubha at 13:23:12
+[ABSENT] 112 - Shiva N at 13:23:12
+[ABSENT] 114 - Pooja N at 13:23:12
+[ABSENT] 102 - Spoorthi S at 13:23:12
+[ABSENT] 111 - leha KC at 13:23:12
+[PRESENT] 114 - Pooja N at 13:24:21
+[ABSENT] 102 - Spoorthi S at 13:24:29
+[ABSENT] 116 - Venkatesh Y J at 13:24:29
+[ABSENT] 111 - leha KC at 13:24:29
+[ABSENT] 105 - bharathi at 13:24:29
+[ABSENT] 108 - Sushmitha U at 13:24:29
+[ABSENT] 101 - Sahana B K at 13:24:29
+[ABSENT] 110 - Shubha at 13:24:29
+[ABSENT] 107 - Sushmitha u at 13:24:29
+[ABSENT] 117 - Shruthi K G at 13:24:29
+[ABSENT] 112 - Shiva N at 13:24:29
+[ABSENT] 115 - Vani V at 13:24:29
+[ABSENT] 118 - Sudeep S at 13:24:29
+[PRESENT] 128 - Spoorthi S at 14:09:20
+[PRESENT] 101 - Sahana B K at 14:09:33
+[PRESENT] 101 - Sahana B K at 14:13:44
+[PRESENT] 129 - Chethan V at 14:14:00
+[PRESENT] 128 - Spoorthi S at 14:14:14
+[ABSENT] 114 - Pooja N at 14:14:24
+[ABSENT] 116 - Venkatesh Y J at 14:14:24
+[ABSENT] 126 - Spoorthi S at 14:14:24
+[ABSENT] 115 - Vani V at 14:14:24
+[ABSENT] 119 - yateesh r at 14:14:24
+[ABSENT] 111 - leha KC at 14:14:24
+[ABSENT] 120 - Yateesh R at 14:14:24
+[ABSENT] 108 - Sushmitha U at 14:14:24
+[ABSENT] 105 - bharathi at 14:14:24
+[ABSENT] 118 - Sudeep S at 14:14:24
+[ABSENT] 123 - Spoorthi S at 14:14:24
+[ABSENT] 130 - Chethan V at 14:14:24
+[ABSENT] 110 - Shubha at 14:14:24
+[ABSENT] 107 - Sushmitha u at 14:14:24
+[ABSENT] 221 - Sarvesh  S at 14:14:24
+[ABSENT] 127 - Spoorthi S at 14:14:24
+[ABSENT] 117 - Shruthi K G at 14:14:24
+[ABSENT] 112 - Shiva N at 14:14:24
+[ABSENT] 102 - Spoorthi S at 14:14:24
+[PRESENT] 101 - Sahana B K at 19:52:10
+[ABSENT] 120 - Yateesh R at 19:52:19
+[ABSENT] 114 - Pooja N at 19:52:19
+[ABSENT] 119 - yateesh r at 19:52:19
+[ABSENT] 105 - bharathi at 19:52:19
+[ABSENT] 130 - Chethan V at 19:52:19
+[ABSENT] 221 - Sarvesh  S at 19:52:19
+[ABSENT] 108 - Sushmitha U at 19:52:19
+[ABSENT] 126 - Spoorthi S at 19:52:19
+[ABSENT] 111 - leha KC at 19:52:19
+[ABSENT] 110 - Shubha at 19:52:19
+[ABSENT] 123 - Spoorthi S at 19:52:19
+[ABSENT] 107 - Sushmitha u at 19:52:19
+[ABSENT] 118 - Sudeep S at 19:52:19
+[ABSENT] 127 - Spoorthi S at 19:52:19
+[ABSENT] 112 - Shiva N at 19:52:19
+[ABSENT] 116 - Venkatesh Y J at 19:52:19
+[ABSENT] 129 - Chethan V at 19:52:19
+[ABSENT] 128 - Spoorthi S at 19:52:19
+[ABSENT] 102 - Spoorthi S at 19:52:19
+[ABSENT] 115 - Vani V at 19:52:19
+[ABSENT] 117 - Shruthi K G at 19:52:19
+[PRESENT] 101 - Sahana B K at 19:33:58
+[PRESENT] 131 - Priya at 19:34:26
+[ABSENT] 111 - leha KC at 19:34:33
+[ABSENT] 128 - Spoorthi S at 19:34:33
+[ABSENT] 118 - Sudeep S at 19:34:33
+[ABSENT] 116 - Venkatesh Y J at 19:34:33
+[ABSENT] 107 - Sushmitha u at 19:34:33
+[ABSENT] 115 - Vani V at 19:34:33
+[ABSENT] 110 - Shubha at 19:34:33
+[ABSENT] 108 - Sushmitha U at 19:34:33
+[ABSENT] 130 - Chethan V at 19:34:33
+[ABSENT] 112 - Shiva N at 19:34:33
+[ABSENT] 114 - Pooja N at 19:34:33
+[ABSENT] 117 - Shruthi K G at 19:34:33
+[ABSENT] 221 - Sarvesh  S at 19:34:33
+[ABSENT] 120 - Yateesh R at 19:34:33
+[PRESENT] 101 - Sahana B K at 08:42:42
+[PRESENT] 128 - Spoorthi S at 08:43:02
+[ABSENT] 130 - Chethan V at 08:43:09
+[ABSENT] 117 - Shruthi K G at 08:43:09
+[ABSENT] 131 - Priya at 08:43:09
+[ABSENT] 107 - Sushmitha u at 08:43:09
+[ABSENT] 108 - Sushmitha U at 08:43:09
+[ABSENT] 115 - Vani V at 08:43:09
+[ABSENT] 116 - Venkatesh Y J at 08:43:09
+[ABSENT] 111 - leha KC at 08:43:09
+[ABSENT] 221 - Sarvesh  S at 08:43:09
+[ABSENT] 120 - Yateesh R at 08:43:09
+[ABSENT] 112 - Shiva N at 08:43:09
+[ABSENT] 110 - Shubha at 08:43:09
+[ABSENT] 114 - Pooja N at 08:43:09
+[PRESENT] 101 - Sahana B K at 11:04:15
+[PRESENT] 128 - Spoorthi S at 11:04:33
+[ABSENT] 131 - Priya at 11:04:58
+[ABSENT] 111 - leha KC at 11:04:58
+[ABSENT] 108 - Sushmitha U at 11:04:58
+[ABSENT] 120 - Yateesh R at 11:04:58
+[ABSENT] 114 - Pooja N at 11:04:58
+[ABSENT] 130 - Chethan V at 11:04:58
+[ABSENT] 110 - Shubha at 11:04:58
+[ABSENT] 115 - Vani V at 11:04:58
+[ABSENT] 116 - Venkatesh Y J at 11:04:58
+[ABSENT] 107 - Sushmitha u at 11:04:58
+[ABSENT] 118 - Sudeep S at 11:04:58
+[ABSENT] 221 - Sarvesh  S at 11:04:58
+[ABSENT] 112 - Shiva N at 11:04:58
+[PRESENT] 133 - Sahana B K at 12:36:20
+[ABSENT] 111 - leha KC at 12:36:25
+[ABSENT] 118 - Sudeep S at 12:36:25
+[ABSENT] 101 - Sahana B K at 12:36:25
+[ABSENT] 114 - Pooja N at 12:36:25
+[ABSENT] 221 - Sarvesh  S at 12:36:25
+[ABSENT] 116 - Venkatesh Y J at 12:36:25
+[ABSENT] 130 - Chethan V at 12:36:25
+[ABSENT] 110 - Shubha at 12:36:25
+[ABSENT] 131 - Priya at 12:36:25
+[ABSENT] 112 - Shiva N at 12:36:25
+[ABSENT] 117 - Shruthi K G at 12:36:25
+[ABSENT] 108 - Sushmitha U at 12:36:25
+[ABSENT] 128 - Spoorthi S at 12:36:25
+[ABSENT] 120 - Yateesh R at 12:36:25
+[ABSENT] 115 - Vani V at 12:36:25
+[ABSENT] 107 - Sushmitha u at 12:36:25
+[PRESENT] 133 - Sahana B K at 12:10:15
+[ABSENT] 131 - Priya at 13:28:41
+[ABSENT] 221 - Sarvesh  S at 13:28:41
+[ABSENT] 114 - Pooja N at 13:28:41
+[ABSENT] 130 - Chethan V at 13:28:41
+[ABSENT] 110 - Shubha at 13:28:41
+[ABSENT] 116 - Venkatesh Y J at 13:28:41
+[ABSENT] 115 - Vani V at 13:28:41
+[ABSENT] 111 - leha KC at 13:28:41
+[ABSENT] 133 - Sahana B K at 13:28:41
+[ABSENT] 108 - Sushmitha U at 13:28:41
+[ABSENT] 112 - Shiva N at 13:28:41
+[ABSENT] 107 - Sushmitha u at 13:28:41
+[ABSENT] 117 - Shruthi K G at 13:28:41
+[ABSENT] 118 - Sudeep S at 13:28:41
+[ABSENT] 120 - Yateesh R at 13:28:41
+[ABSENT] 128 - Spoorthi S at 13:28:41
+[ABSENT] 101 - Sahana B K at 13:28:41
+[PRESENT] 133 - Sahana B K at 13:29:44
+[PRESENT] 200 - bhavana at 17:37:07
+[ABSENT] 117 - Shruthi K G at 17:37:17
+[ABSENT] 133 - Sahana B K at 17:37:17
+[ABSENT] 107 - Sushmitha u at 17:37:17
+[ABSENT] 108 - Sushmitha U at 17:37:17
+[ABSENT] 110 - Shubha at 17:37:17
+[ABSENT] 116 - Venkatesh Y J at 17:37:17
+[ABSENT] 120 - Yateesh R at 17:37:17
+[ABSENT] 112 - Shiva N at 17:37:17
+[ABSENT] 131 - Priya at 17:37:17
+[ABSENT] 118 - Sudeep S at 17:37:17
+[ABSENT] 111 - leha KC at 17:37:17
+[ABSENT] 128 - Spoorthi S at 17:37:17
+[ABSENT] 114 - Pooja N at 17:37:17
+[ABSENT] 101 - Sahana B K at 17:37:17
+[ABSENT] 130 - Chethan V at 17:37:17
+[ABSENT] 221 - Sarvesh  S at 17:37:17
+[ABSENT] 115 - Vani V at 17:37:17
+[PRESENT] 133 - Sahana B K at 12:27:14
+[PRESENT] 133 - Sahana B K at 12:33:46
+[PRESENT] 133 - Sahana B K at 12:37:42
+[PRESENT] 200 - bhavana at 12:38:09

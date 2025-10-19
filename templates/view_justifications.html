@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Submitted Justifications</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #74ebd5, #acb6e5);
+      padding: 40px;
+      margin: 0;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 800px;
+      margin: auto;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      text-align: center;
+      padding: 12px;
+      border: 1px solid #ccc;
+    }
+    th {
+      background: #34495e;
+      color: white;
+    }
+    .back-btn {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .back-btn a {
+      text-decoration: none;
+      color: #007bff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2><i class="fas fa-file-alt"></i> Submitted Justifications</h2>
+    {% if justifications %}
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Subject</th>
+          <th>Reason</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in justifications %}
+        <tr>
+          <td>{{ row['Date'] }}</td>
+          <td>{{ row['Subject'] }}</td>
+          <td>{{ row['Reason'] }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% else %}
+    <p style="text-align:center;">No justifications submitted yet.</p>
+    {% endif %}
+
+    <div class="back-btn">
+      <a href="{{ url_for('student_dashboard') }}">← Back to Dashboard</a>
+    </div>
+  </div>
+</body>
+</html>

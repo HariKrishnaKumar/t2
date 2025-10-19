@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}📊 Admin Dashboard{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2 class="text-center mb-4"><i class="fas fa-chart-bar"></i> Today's Attendance</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-body text-center">
+                    <h5 class="card-title"><i class="fas fa-users"></i> Total Students</h5>
+                    <p class="card-text display-6">{{ total_students }}</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-body text-center">
+                    <h5 class="card-title"><i class="fas fa-user-check"></i> Present Today</h5>
+                    <p class="card-text display-6">{{ total_present }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-custom mt-4">
+        <h5 class="text-center"><i class="fas fa-chart-pie"></i> Present vs Absent</h5>
+        <canvas id="todayChart" height="120"></canvas>
+    </div>
+
+    {% if daily_summary %}
+    <div class="table-responsive card-custom mt-4">
+        <table class="table table-bordered table-hover text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>ID</th><th>Name</th><th>Subject</th><th>Branch</th><th>Year</th><th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in daily_summary %}
+                <tr>
+                    <td>{{ row[1] }}</td>
+                    <td>{{ row[2] }}</td>
+                    <td>{{ row[3] }}</td>
+                    <td>{{ row[4] }}</td>
+                    <td>{{ row[5] }}</td>
+                    <td>
+                        {% if row[6]|lower == 'present' %}
+                            <span class="badge bg-success">Present</span>
+                        {% else %}
+                            <span class="badge bg-danger">Absent</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+    <div class="alert alert-warning text-center mt-4">
+        <i class="fas fa-info-circle"></i> No attendance records found for today.
+    </div>
+    {% endif %}
+</div>
+
+<!-- Chart.js Library -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const ctx = document.getElementById('todayChart').getContext('2d');
+    new Chart(ctx, {
+        type: 'pie',
+        data: {
+            labels: ['Present', 'Absent'],
+            datasets: [{
+                label: 'Today',
+                data: [{{ total_present }}, {{ total_students - total_present }}],
+                backgroundColor: ['#28a745', '#dc3545'],
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { position: 'top' },
+                title: { display: false }
+            }
+        }
+    });
+</script>
+{% endblock %}

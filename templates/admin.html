@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            height: 100vh;
+            background: linear-gradient(135deg, #1f4037, #99f2c8);
+        }
+        .sidebar {
+            width: 220px;
+            background-color: #1a1a2e;
+            padding: 20px;
+            color: #fff;
+        }
+        .sidebar h2 {
+            text-align: center;
+            color: #00c9a7;
+            margin-bottom: 30px;
+        }
+        .sidebar a, .sidebar form button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 10px;
+            background-color: transparent;
+            color: #ddd;
+            text-align: left;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+        .sidebar a:hover, .sidebar form button:hover {
+            background-color: #16213e;
+            color: #00f5c3;
+        }
+        .sidebar i {
+            margin-right: 10px;
+        }
+        .content {
+            flex-grow: 1;
+            padding: 40px;
+            background: #f5f5f5;
+            overflow-y: auto;
+        }
+        .date-range-form {
+            margin-top: 20px;
+        }
+        .date-range-form input[type="date"] {
+            padding: 8px;
+            font-size: 14px;
+            margin: 0 10px 10px 0;
+        }
+        .date-range-form button {
+            padding: 8px 16px;
+            font-size: 14px;
+            background-color: #1a1a2e;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .date-range-form button:hover {
+            background-color: #16213e;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+    <h2><i class="fa-solid fa-book"></i> Menu</h2>
+    <a href="/view"><i class="fa-solid fa-calendar-day"></i> Today</a>
+    <a href="/weekly"><i class="fa-solid fa-calendar-week"></i> Weekly</a>
+    <a href="/monthly"><i class="fa-solid fa-calendar-days"></i> Monthly</a>
+    <a href="/date_range"><i class="fa-solid fa-location-dot"></i> Attendance Between Dates</a>
+    <a href="/show_absentees"><i class="fa-solid fa-paper-plane"></i> SMS to Absentees</a>
+  <a href="{{ url_for('admin_justifications') }}"><i class="fas fa-clipboard-list"></i> Review Justifications</a>
+    <form action="/export" method="POST">
+        <button type="submit"><i class="fa-solid fa-file-export"></i> Export to CSV</button>
+    </form>
+
+    <a href="/attendance_charts"><i class="fa-solid fa-chart-pie"></i> Graphical Reports</a>
+    <a href="/"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+
+</div>
+
+
+
+
+    <div class="content">
+        <h1>Welcome to Admin Dashboard</h1>
+        <p>Select an option from the menu to begin managing attendance records.</p>
+    </div>
+</body>
+</html>

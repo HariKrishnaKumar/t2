@@ -1,0 +1,13 @@
+git clone https://github.com/davisking/dlib.git
+
+cd dlib
+
+python -m pip install --upgrade pip setuptools wheel
+
+pip install build
+
+python -m build --wheel
+(op) Successfully built <version that is installed>
+
+pip install dist/<version that is installed>
+ex: pip install dist/dlib-20.0.99-cp311-cp311-win_amd64.whl

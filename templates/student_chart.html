@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>📊 Attendance Chart</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #43cea2, #185a9d);
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      background: white;
+      max-width: 950px;
+      margin: 50px auto;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 26px;
+      color: #2c3e50;
+    }
+    #chart-container {
+      width: 100%;
+      height: 400px;
+    }
+    .chart-box {
+      padding: 20px;
+      background-color: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    .back-btn {
+      text-align: center;
+      margin-top: 30px;
+    }
+    .back-btn a {
+      background-color: #007bff;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    .back-btn a:hover {
+      background-color: #0056b3;
+    }
+    .summary-row {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 30px;
+    }
+    .summary-box {
+      background-color: #ecf0f1;
+      padding: 15px 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .summary-box h4 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #333;
+    }
+    .summary-box p {
+      font-size: 20px;
+      font-weight: bold;
+      color: #0072ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2><i class="fas fa-chart-pie"></i> Subject-wise Attendance Chart</h2>
+
+    <div class="summary-row">
+      <div class="summary-box">
+        <h4>Total Days Present</h4>
+        <p>{{ total_present }}</p>
+      </div>
+      <div class="summary-box">
+        <h4>Total Days Absent</h4>
+        <p>{{ total_absent }}</p>
+      </div>
+    </div>
+
+    <div id="chart-container" class="chart-box">
+      <canvas id="attendanceChart"></canvas>
+    </div>
+
+    <div class="back-btn">
+      <a href="{{ url_for('student_dashboard') }}">⬅ Back to Dashboard</a>
+    </div>
+  </div>
+
+  <script>
+    const ctx = document.getElementById('attendanceChart').getContext('2d');
+    const chart = new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: {{ labels|tojson }},
+        datasets: [
+          {
+            label: 'Present',
+            backgroundColor: '#2ecc71',
+            data: {{ present_data|tojson }}
+          },
+          {
+            label: 'Absent',
+            backgroundColor: '#e74c3c',
+            data: {{ absent_data|tojson }}
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { position: 'top' },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                return `${context.dataset.label}: ${context.parsed.y}`;
+              }
+            }
+          },
+          datalabels: {
+            anchor: 'end',
+            align: 'top',
+            formatter: Math.round,
+            font: {
+              weight: 'bold'
+            }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true
+          }
+        }
+      },
+      plugins: [ChartDataLabels]
+    });
+  </script>
+</body>
+</html>

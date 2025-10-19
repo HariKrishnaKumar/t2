@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard - Smart Attendance</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 12px;
+            padding: 30px 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .profile {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .profile i {
+            font-size: 60px;
+            color: #0072ff;
+            margin-right: 20px;
+        }
+        .profile-details h2 {
+            margin: 0;
+            font-size: 26px;
+        }
+        .profile-details p {
+            margin: 3px 0;
+            color: #555;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+        }
+        .stat-box {
+            background: #f8f9fa;
+            padding: 20px 30px;
+            border-radius: 10px;
+            text-align: center;
+            width: 200px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+        .stat-box h4 {
+            margin-bottom: 10px;
+        }
+        .stat-box p {
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .menu {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .menu-card {
+            background: #16213e;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 220px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .menu-card i {
+            font-size: 24px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        .menu-card:hover {
+            background: #00f5c3;
+            color: black;
+        }
+        .logout-btn {
+            background: #e74c3c;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+            margin-top: 30px;
+        }
+        .logout-btn:hover {
+            background: #c0392b;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="profile">
+        <i class="fas fa-user-circle"></i>
+        <div class="profile-details">
+            <h2>{{ student.Name }}</h2>
+            <p><strong>ID:</strong> {{ student.ID }}</p>
+            <p><strong>Branch:</strong> {{ student.Branch }}</p>
+            <p><strong>Year:</strong> {{ student.Year }}</p>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-box">
+            <h4>Present</h4>
+            <p style="color: green">{{ stats.present }}</p>
+        </div>
+        <div class="stat-box">
+            <h4>Absent</h4>
+            <p style="color: red">{{ stats.absent }}</p>
+        </div>
+        <div class="stat-box">
+            <h4>Percentage</h4>
+            <p style="color: #0072ff">{{ stats.percentage }}%</p>
+        </div>
+    </div>
+
+    <div class="menu">
+        <a href="{{ url_for('student_attendance') }}" class="menu-card">
+            <i class="fas fa-calendar-check"></i>
+            View Attendance
+        </a>
+        <a href="{{ url_for('student_chart') }}" class="menu-card">
+            <i class="fas fa-chart-bar"></i>
+            View Chart
+        </a>
+        <a href="{{ url_for('student_download') }}" class="menu-card">
+            <i class="fas fa-file-download"></i>
+            Download Report
+        </a>
+    </div>
+
+    <form method="GET" action="/logout">
+        <button class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+    </form>
+</div>
+</body>
+</html>
